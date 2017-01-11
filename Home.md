@@ -1,0 +1,3 @@
+Welcome to the home of VoraBot!
+
+This is the official wiki page for the VoraBot IRC bot/Twitch bot. The main goals I want to achieve with this project is an easily setup, highly customizable, free to use, self hosted IRC bot. As of right now (11/1-2017) I am working on getting the basic backend to work. Then I will move on with making the ui. The ui will be made with pyqt and QtDesigner. This is to allow for easy customization and upgrading.
